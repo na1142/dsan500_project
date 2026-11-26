@@ -1,0 +1,5 @@
+.env
+data/raw-data/
+data/processed-data/
+.quarto/
+.DS_Store
