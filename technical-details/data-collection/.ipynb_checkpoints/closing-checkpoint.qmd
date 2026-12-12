@@ -1,0 +1,11 @@
+## Challenges
+
+The bill list endpoint didn’t let me search by keyword so I had to download the full House and Senate lists and filtered the titles in Python. Getting records for each match took a while and one request timed out but saving each response as it came in let me pick up where I left off. Only 97 of the 353 bills had usable summaries and recent bills can still be waiting on summaries, the 119th Congress was still in session when I got the data so incomplete records, some of those bills could still gain cosponsors or move past committee. The title search also picked up 6 AI/AN CAPTA bills because AI/AN stands for American Indian and Alaska Native. I made a lazy choice to keep those because they make up less than 2% of the dataset.
+
+## Benchmarks
+
+My search returned 353 bills across four Congresses. A quantitative analysis of federal AI bills looked at 150 bills from the 118th Congress, Heonuk Ha’s AI & Society paper analyzed 204 bills from the 117th and 118th Congresses. The time periods and rules for picking bills are different so the counts give a rough comparison of dataset size.
+
+## Conclusion and future steps
+
+I collected the raw bill details, actions, summaries, subjects, cosponsor records for the matched bills which gave me enough to build the targets and trace where each value came from. Next steps would be to search the full bill text to catch bills that mention AI somewhere other than the title. I’d also check ambiguous matches like AI/AN by hand before adding more Congresses.

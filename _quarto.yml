@@ -1,7 +1,10 @@
 project:
   type: website
   resources:
-    - audio
+    - data/raw-data/bill-details/116-hr-2549.json
+    - data/processed-data/bills.csv
+    - data/processed-data/summaries.csv
+    - data/raw-data/bill-details/116-hr-3230.json
   render:
     - "*.qmd"
     - "*.ipynb"
@@ -14,8 +17,6 @@ website:
     left:
       - href: index.qmd
         text: Home
-      - href: instructions/overview.qmd
-        text: Instructions
 
       - href: report/report.qmd
         text: Report

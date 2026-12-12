@@ -8,5 +8,7 @@ In this section, provide a high-level overview for technical staff, summarizing 
 
 This overview should give technical staff a clear understanding of the context and importance of the work, while guiding them on what to focus on in the details that follow.
 
-I wanted to see what Congress was doing about AI and how much support those bills got. I collected 353 House and Senate bills from the 116th through 119th Congresses using an AI keyword search on bill titles. I use the bills to study bipartisan support, predict cosponsor counts and compare policy areas, and used the summaries to answer questions about specific topics like deepfakes.
+I wanted to see what Congress was doing about AI and how much support those bills got, which involved collecting 353 House and Senate bills from the 116th through 119th Congresses using an AI keyword search on bill titles. I use the bills to study bipartisan support, predict cosponsor counts, compare policy areas. I used the summaries to answer questions about specific topics like deepfakes.
+
+I wanted to build a dataset of AI related House and Senate bills from the 116th through 119th Congresses. I used the Congress.gov API because it’s the official source and it included bills from the ongoing 119th Congress and the project required an API. I pulled the full bill lists and searched the titles for AI keywords and spelling variations. For each match I saved the raw bill details, actions, summaries, subjects, cosponsors so I’d have enough info to build the targets later. I set it up to skip files I already downloaded so I could rerun the collection without asking the API for everything again.
 
