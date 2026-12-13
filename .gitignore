@@ -3,3 +3,7 @@ data/raw-data/
 data/processed-data/
 .quarto/
 .DS_Store
+/.quarto/
+**/*.quarto_ipynb
+.ipynb_checkpoints/
+.virtual_documents/

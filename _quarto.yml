@@ -11,7 +11,7 @@ project:
     - "!xtra"
 
 website:
-  title: "DSAN-5000: Project"
+  title: "AI Bills in Congress"
   favicon: "assets/gu-logo.png"
   navbar:
     left:

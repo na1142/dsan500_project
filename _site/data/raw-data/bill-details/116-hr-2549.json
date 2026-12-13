@@ -1,0 +1,76 @@
+{
+    "bill": {
+        "actions": {
+            "count": 5,
+            "url": "https://api.congress.gov/v3/bill/116/hr/2549/actions?format=json"
+        },
+        "committees": {
+            "count": 2,
+            "url": "https://api.congress.gov/v3/bill/116/hr/2549/committees?format=json"
+        },
+        "congress": 116,
+        "constitutionalAuthorityStatementText": "<pre>\n[Congressional Record Volume 165, Number 75 (Tuesday, May 7, 2019)]\n[House]\nFrom the Congressional Record Online through the Government Publishing Office [<a href=\"http://www.gpo.gov\">www.gpo.gov</a>]\nBy Mr. GRIJALVA:\nH.R. 2549.\nCongress has the power to enact this legislation pursuant\nto the following:\nU.S. Const. art. I, Sec. Sec. 1 and 8.\n[Page H3475]\n</pre>",
+        "cosponsors": {
+            "count": 2,
+            "countIncludingWithdrawnCosponsors": 2,
+            "url": "https://api.congress.gov/v3/bill/116/hr/2549/cosponsors?format=json"
+        },
+        "introducedDate": "2019-05-07",
+        "latestAction": {
+            "actionDate": "2019-05-16",
+            "text": "Referred to the Subcommittee for Indigenous Peoples of the United States."
+        },
+        "legislationUrl": "https://www.congress.gov/bill/116th-congress/house-bill/2549",
+        "number": "2549",
+        "originChamber": "House",
+        "originChamberCode": "H",
+        "policyArea": {
+            "name": "Native Americans"
+        },
+        "relatedBills": {
+            "count": 3,
+            "url": "https://api.congress.gov/v3/bill/116/hr/2549/relatedbills?format=json"
+        },
+        "sponsors": [
+            {
+                "bioguideId": "G000551",
+                "district": 3,
+                "firstName": "Raúl",
+                "fullName": "Rep. Grijalva, Raúl M. [D-AZ-3]",
+                "isByRequest": "N",
+                "lastName": "Grijalva",
+                "middleName": "M.",
+                "party": "D",
+                "state": "AZ",
+                "url": "https://api.congress.gov/v3/member/G000551?format=json"
+            }
+        ],
+        "subjects": {
+            "count": 11,
+            "url": "https://api.congress.gov/v3/bill/116/hr/2549/subjects?format=json"
+        },
+        "summaries": {
+            "count": 1,
+            "url": "https://api.congress.gov/v3/bill/116/hr/2549/summaries?format=json"
+        },
+        "textVersions": {
+            "count": 1,
+            "url": "https://api.congress.gov/v3/bill/116/hr/2549/text?format=json"
+        },
+        "title": "AI/AN CAPTA",
+        "titles": {
+            "count": 4,
+            "url": "https://api.congress.gov/v3/bill/116/hr/2549/titles?format=json"
+        },
+        "type": "HR",
+        "updateDate": "2025-12-05T18:56:29Z",
+        "updateDateIncludingText": "2025-12-05T18:56:29Z"
+    },
+    "request": {
+        "billNumber": "2549",
+        "billType": "hr",
+        "congress": "116",
+        "contentType": "application/json",
+        "format": "json"
+    }
+}
